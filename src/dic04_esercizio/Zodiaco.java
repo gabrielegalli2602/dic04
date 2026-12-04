@@ -7,7 +7,7 @@ public class Zodiaco {
 
 	public void mostraSegno() {
 
-		if (mese == "gennaio") {
+		if (mese.equals("gennaio")) {
 			if (giorno<1 || giorno>31) {
 				System.out.println("Data inesistente");
 			} else if (giorno <= 19) {
@@ -16,7 +16,7 @@ public class Zodiaco {
 				System.out.println("Acquario");
 			}
 
-		} else if (mese == "febbraio") {
+		} else if (mese.equals("febbraio")) {
 			if (giorno<1 || giorno>28) {
 				System.out.println("Data inesistente");
 			} else if (giorno <= 18) {
@@ -25,7 +25,7 @@ public class Zodiaco {
 				System.out.println("Pesci");
 			}
 
-		} else if (mese == "marzo") {
+		} else if (mese.equals("marzo")) {
 			if (giorno<1 || giorno>31) {
 				System.out.println("Data inesistente");
 			} else if (giorno <= 18) {
@@ -34,7 +34,7 @@ public class Zodiaco {
 				System.out.println("Pesci");
 			}
 
-		} else if (mese == "aprile") {
+		} else if (mese.equals("aprile")) {
 			if (giorno<1 || giorno>30) {
 				System.out.println("Data inesistente");
 			} else if (giorno <= 19) {
@@ -43,7 +43,7 @@ public class Zodiaco {
 				System.out.println("Toro");
 			}
 
-		} else if (mese == "maggio") {
+		} else if (mese.equals("maggio")) {
 			if (giorno<1 || giorno>30) {
 				System.out.println("Data inesistente");
 			} else if (giorno <= 20) {
@@ -52,7 +52,7 @@ public class Zodiaco {
 				System.out.println("Gemelli");
 			}
 
-		} else if (mese == "giugno") {
+		} else if (mese.equals("giugno")) {
 			if (giorno<1 || giorno>30) {
 				System.out.println("Data inesistente");
 			} else if (giorno <= 20) {
@@ -61,7 +61,7 @@ public class Zodiaco {
 				System.out.println("Cancro");
 			}
 
-		} else if (mese == "luglio") {
+		} else if (mese.equals("luglio")) {
 			if (giorno<1 || giorno>31) {
 				System.out.println("Data inesistente");
 			} else if (giorno <= 22) {
@@ -70,7 +70,7 @@ public class Zodiaco {
 				System.out.println("Leone");
 			}
 
-		} else if (mese == "agosto") {
+		} else if (mese.equals("agosto")) {
 			if (giorno<1 || giorno>31) {
 				System.out.println("Data inesistente");
 			} else if (giorno <= 22) {
@@ -79,7 +79,7 @@ public class Zodiaco {
 				System.out.println("Vergine");
 			}
 
-		} else if (mese == "settembre") {
+		} else if (mese.equals("settembre")) {
 			if (giorno<1 || giorno>30) {
 				System.out.println("Data inesistente");
 			} else if (giorno <= 22) {
@@ -88,7 +88,7 @@ public class Zodiaco {
 				System.out.println("Bilancia");
 			}
 
-		} else if (mese == "ottobre") {
+		} else if (mese.equals("ottobre")) {
 			if (giorno<1 || giorno>31) {
 				System.out.println("Data inesistente");
 			} else if (giorno <= 22) {
@@ -97,7 +97,7 @@ public class Zodiaco {
 				System.out.println("Scorpione");
 			}
 
-		} else if (mese == "novembre") {
+		} else if (mese.equals("novembre")) {
 			if (giorno<1 || giorno>30) {
 				System.out.println("Data inesistente");
 			} else if (giorno <= 21) {
@@ -106,7 +106,7 @@ public class Zodiaco {
 				System.out.println("Saggittario");
 			}
 
-		} else if (mese == "dicembre") {
+		} else if (mese.equals("dicembre")) {
 			if (giorno<1 || giorno>31) {
 				System.out.println("Data inesistente");
 			} else if (giorno <= 21) {
