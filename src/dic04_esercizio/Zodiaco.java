@@ -29,9 +29,9 @@ public class Zodiaco {
 			if (giorno<1 || giorno>31) {
 				System.out.println("Data inesistente");
 			} else if (giorno <= 18) {
-				System.out.println("Acquario");
-			} else {
 				System.out.println("Pesci");
+			} else {
+				System.out.println("Ariete");
 			}
 
 		} else if (mese.equals("aprile")) {
